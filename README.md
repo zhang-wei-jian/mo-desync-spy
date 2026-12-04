@@ -4,6 +4,8 @@
 
 不读内存、不注入、不改游戏、不需要管理员权限。唯一的输入是游戏自己生成的文件。
 
+**下载**：[最新版 Release](https://github.com/zhang-wei-jian/mo-desync-spy/releases/latest) → `desync_spy.exe`，双击即用（Windows，不用装 Python）。
+
 ---
 
 ## 1. 它是怎么工作的
