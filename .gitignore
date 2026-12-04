@@ -1,0 +1,19 @@
+# 打包产物 / 运行产物
+dist/
+build/
+dist.zip
+*.spec.bak
+
+# 运行时生成
+dumps/
+desync_log.txt
+game_dir.txt
+__pycache__/
+*.pyc
+
+# 本地测试目录（含游戏本体，绝对不要提交）
+_t/
+
+# 编辑器
+.vscode/
+.idea/
