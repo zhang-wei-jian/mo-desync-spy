@@ -1226,6 +1226,7 @@ def _spinner_wait(filename, poll=1.5):
 def mode_auto(filename="gamemd.exe", interval=1.5, poll=1.5):
     """全自动：等游戏 -> 盯着 debug 目录 -> 一出不同步就报出是谁。不用按任何键。"""
     print("=== 不同步抓人器（自动模式） ===")
+    print(paint("GitHub: ", GREY) + paint("https://github.com/zhang-wei-jian/mo-desync-spy", BLUE, BOLD))
     print("打开就行，什么都不用按。关掉窗口 = 退出。")
     print("游戏没开也没关系，它会在这儿等。\n")
     here = APP_DIR

@@ -1,5 +1,6 @@
 # 打包产物 / 运行产物
 dist/
+dist_new/
 build/
 dist.zip
 *.spec.bak
